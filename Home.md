@@ -19,7 +19,7 @@ Here is the [slack channel](https://diagram2018codesprint.slack.com/messages/CAQ
 * Short and multiple long
 
 
-# Project Implementation
+# Project Solution
 * Short mapped to alt of image
 * Icon is visible (bottom right hand of image)
 * Summary/Details with: 
